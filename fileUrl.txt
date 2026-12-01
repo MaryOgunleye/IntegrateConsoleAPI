@@ -1,0 +1,3 @@
+﻿
+11/9/2025 8:17:07 PM: mary called API at https://api.aruljohn.com/ip. Response: 130.43.152.202
+{DateTime.Now}: {username} called API at {url}. Response: {responseBody}{Environment.NewLine}{DateTime.Now}: {username} called API at {url}. Response: {responseBody}{Environment.NewLine}{DateTime.Now}: {username} called API at {url}. Response: {responseBody}{Environment.NewLine}
